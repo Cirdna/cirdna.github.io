@@ -784,75 +784,6 @@ p {
 	border-bottom: 1px solid var(--line);
 }
 
-/* ---------- Testimonial ---------- */
-.testimonial {
-	margin: 0;
-	position: relative;
-	border: 1px solid var(--line);
-	border-radius: var(--radius);
-	padding: 48px 56px;
-	background:
-		radial-gradient(520px circle at 0% 0%, rgba(147, 129, 255, 0.18), transparent 60%),
-		linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
-}
-
-.testimonial blockquote {
-	margin: 0;
-}
-
-.testimonial-quote {
-	font-family: var(--display);
-	font-size: clamp(22px, 2.8vw, 32px);
-	font-weight: 600;
-	line-height: 1.35;
-	letter-spacing: -0.02em;
-	margin-bottom: 28px;
-}
-
-.testimonial-highlights {
-	list-style: none;
-	margin: 0 0 32px;
-	padding: 0;
-	display: grid;
-	grid-template-columns: repeat(2, 1fr);
-	gap: 16px;
-}
-
-.testimonial-highlights li {
-	color: var(--muted);
-	font-size: 15px;
-	padding-left: 16px;
-	border-left: 2px solid rgba(147, 129, 255, 0.5);
-}
-
-.testimonial figcaption {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: baseline;
-	gap: 4px 12px;
-	font-size: 15px;
-}
-
-.testimonial figcaption span {
-	color: var(--muted);
-}
-
-.testimonial-context {
-	flex-basis: 100%;
-	font-size: 13px;
-	color: var(--dim) !important;
-}
-
-@media (max-width: 720px) {
-	.testimonial {
-		padding: 32px 24px;
-	}
-
-	.testimonial-highlights {
-		grid-template-columns: 1fr;
-	}
-}
-
 /* ---------- Experience rows ---------- */
 .rows {
 	list-style: none;
@@ -1337,4 +1268,11 @@ a.card:hover .card-link .arrow {
 		opacity: 1;
 		transform: none;
 	}
+}
+
+/* Reference letter link on experience entries */
+.ref-link {
+	display: inline-block;
+	margin-top: 10px;
+	font-size: 0.9rem;
 }

@@ -39,6 +39,7 @@ export const roles: Role[] = [
 		org: 'Accenture Singapore',
 		dates: 'May 2026 – Aug 2026',
 		internship: true,
+		reference: { label: 'Reference letter from my manager (PDF)', href: '/docs/accenture-reference-letter.pdf' },
 		summary:
 			'Helped build AI agents for requirement gathering and data modelling, prototyped an AI-agent automation for a data ingestion pipeline, ran user research and supported a client tender.',
 		points: [

@@ -66,6 +66,7 @@ useSeoMeta({
 					<ul v-if="r.points.length">
 						<li v-for="(pt, i) in r.points" :key="i" v-html="pt" />
 					</ul>
+					<a v-if="r.reference" class="inline-link ref-link" :href="r.reference.href" target="_blank" rel="noopener">{{ r.reference.label }} <span class="arrow">&nearr;</span></a>
 				</li>
 			</ol>
 		</div>
