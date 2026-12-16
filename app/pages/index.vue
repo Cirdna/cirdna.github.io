@@ -36,7 +36,7 @@ const featured = completed.filter((p) => p.featured)
 				</div>
 			</div>
 			<div class="hero-photo reveal" style="--d: 0.15s">
-				<img src="/images/me-web.jpg" alt="Andric Ang standing under cherry blossoms" width="720" height="956" />
+				<img src="/images/me-web.jpg" alt="Andric Ang on a tree-lined street in autumn" width="720" height="900" />
 				<div class="photo-tag"><strong>Year 2 · SMU</strong><span>BSc Information Systems</span></div>
 			</div>
 		</div>

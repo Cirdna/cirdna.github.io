@@ -24,7 +24,7 @@ useSeoMeta({
 	<section class="section" style="padding-top: 24px">
 		<div class="container split">
 			<div class="about-photo reveal">
-				<img src="/images/me-web.jpg" alt="Andric Ang" width="720" height="956" loading="lazy" />
+				<img src="/images/me-web.jpg" alt="Andric Ang" width="720" height="900" loading="lazy" />
 			</div>
 			<div class="prose reveal">
 				<p class="lede">
