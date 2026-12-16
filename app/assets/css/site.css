@@ -354,6 +354,19 @@ p {
 	background: currentColor;
 }
 
+.badge-award {
+	display: inline-flex;
+	align-items: center;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 3px 10px;
+	border-radius: 999px;
+	color: #c4c1ff;
+	background: rgba(147, 129, 255, 0.12);
+	border: 1px solid rgba(147, 129, 255, 0.35);
+	white-space: nowrap;
+}
+
 /* ---------- Sections ---------- */
 .section {
 	padding: 96px 0;

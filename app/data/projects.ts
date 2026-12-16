@@ -9,18 +9,12 @@ export interface Project {
 	meta?: string
 	/** Shown as a badge; set only for unfinished work */
 	status?: 'In progress' | 'Early stage'
+	/** Competition result, shown as a badge */
+	award?: string
 	featured?: boolean
 }
 
 export const inProgress: Project[] = [
-	{
-		title: 'AITHENA',
-		description:
-			'A contract-ingestion tool for the SMU LIT Legal-Tech Hackathon 2026 that surfaces obligations, renewal dates and conflicts across contracts, with clause-level provenance. Built with Claude Code.',
-		tags: ['Legal tech', 'Claude Code'],
-		meta: 'Hackathon',
-		status: 'In progress',
-	},
 	{
 		title: 'NextOwner',
 		description:
@@ -31,7 +25,49 @@ export const inProgress: Project[] = [
 	},
 ]
 
+export const hackathons: Project[] = [
+	{
+		title: 'BrainHack TIL-AI 2026',
+		description:
+			'Team of five competing across computer vision, NLP, adversarial ML and autonomous-agent challenges. For the agents challenge we tried PPO, residual RL, genetic algorithms and self-play; our finals agent was rule-based with BFS pathfinding, tuned through A/B tests.',
+		tags: ['Computer vision', 'NLP', 'Reinforcement learning', 'Agents'],
+		meta: 'DSTA · Jun 2026',
+		award: 'Finalist',
+	},
+	{
+		title: 'DealHound',
+		description:
+			'An AI buyer’s agent built by a team of three for the PayPal AI Hackathon 2026. It watches listings, screens out scam listings with quoted evidence, haggles with seller agents inside a spending limit enforced in code, and hands off to PayPal for approval and payment.',
+		tags: ['AI agents', 'Nuxt', 'Supabase', 'PayPal Agent Toolkit', 'Groq'],
+		meta: 'PayPal AI Hackathon 2026',
+		link: 'https://github.com/Cirdna/PayPALS',
+	},
+	{
+		title: 'AITHENA',
+		description:
+			'A contract-ingestion tool for the SMU LIT Legal-Tech Hackathon 2026 that surfaces obligations, renewal dates and conflicts across contracts, with clause-level provenance. Built with Claude Code.',
+		tags: ['Legal tech', 'Claude Code'],
+		meta: 'SMU LIT Legal-Tech Hackathon 2026',
+		status: 'In progress',
+	},
+]
+
 export const completed: Project[] = [
+	{
+		title: 'CodeAlong: live-coding classroom',
+		description:
+			'Team of six (SMU Web Application Development II). Professors code live while students follow in a browser IDE running real Node, with a live “who’s stuck” dashboard, an AI-assisted help queue for TAs, replays and end-of-class reports. I owned the database (Supabase/Postgres schema, RLS policies, views and triggers), auth and roles, and the data behind the reports.',
+		tags: ['Vue 3', 'Supabase', 'Postgres', 'Vitest', 'Playwright', 'Vercel'],
+		meta: 'SMU · Nov 2026',
+		link: 'https://github.com/Cirdna/codeAlong',
+	},
+	{
+		title: 'WADTIFY: playlist manager',
+		description:
+			'Team of six (SMU IS113). A music web app where users sign up, upload songs, build playlists, favourite and review tracks, with authentication on every protected action. I built playlist management.',
+		tags: ['Express.js', 'MongoDB', 'EJS', 'MVC'],
+		meta: 'SMU',
+	},
 	{
 		title: 'Smart Virtual Counsellor',
 		description:
