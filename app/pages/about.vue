@@ -24,7 +24,7 @@ useSeoMeta({
 	<section class="section" style="padding-top: 24px">
 		<div class="container split">
 			<div class="about-photo reveal">
-				<img src="/images/me-web.jpg" alt="Andric Ang" width="720" height="956" loading="lazy" />
+				<img src="/images/me-web.jpg" alt="Andric Ang" width="720" height="900" loading="lazy" />
 			</div>
 			<div class="prose reveal">
 				<p class="lede">
@@ -39,9 +39,9 @@ useSeoMeta({
 					<strong>SkillsFuture Singapore</strong>.
 				</p>
 				<p>
-					At SMU I hold a <strong>4.00 / 4.00 cGPA</strong> (uncapped 4.06) and am on track for Summa Cum Laude. I made the Dean's List
-					(AY2025/26) and am an SMU Merit Scholar. I also mentor at Coders Assembly, was a Teaching Assistant for Economics &amp; Society, and
-					was a finalist at <strong>BrainHack TIL-AI 2026</strong>.
+					I'm on track for Summa Cum Laude at SMU, made the Dean's List (AY2025/26) and am an SMU Merit Scholar. I also mentor at Coders
+					Assembly, will be a Teaching Assistant for Data Structures and Algorithms from January 2027, was a Teaching Assistant for
+					Economics &amp; Society, and was a finalist at <strong>BrainHack TIL-AI 2026</strong>.
 				</p>
 				<p>
 					Outside of work I'm a competitive gamer who reviews his own stats to improve (I founded and ran an eSports team for four years), and

@@ -11,6 +11,12 @@ export interface Role {
 
 export const roles: Role[] = [
 	{
+		title: 'Teaching Assistant, Data Structures and Algorithms (incoming)',
+		org: 'Singapore Management University',
+		dates: 'Jan 2027 – May 2027',
+		points: [],
+	},
+	{
 		title: 'Coders Assembly Mentor',
 		org: 'Singapore Management University',
 		dates: 'Aug 2026 – Present',
