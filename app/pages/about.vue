@@ -39,9 +39,9 @@ useSeoMeta({
 					<strong>SkillsFuture Singapore</strong>.
 				</p>
 				<p>
-					At SMU I hold a <strong>4.00 / 4.00 cGPA</strong> (uncapped 4.06) and am on track for Summa Cum Laude. I made the Dean's List
-					(AY2025/26) and am an SMU Merit Scholar. I also mentor at Coders Assembly, was a Teaching Assistant for Economics &amp; Society, and
-					was a finalist at <strong>BrainHack TIL-AI 2026</strong>.
+					I'm on track for Summa Cum Laude at SMU, made the Dean's List (AY2025/26) and am an SMU Merit Scholar. I also mentor at Coders
+					Assembly, was a Teaching Assistant for Data Structures and Algorithms and for Economics &amp; Society, and was a finalist at
+					<strong>BrainHack TIL-AI 2026</strong>.
 				</p>
 				<p>
 					Outside of work I'm a competitive gamer who reviews his own stats to improve (I founded and ran an eSports team for four years), and
