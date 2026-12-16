@@ -1,403 +1,235 @@
+<!DOCTYPE html>
 <html lang="en">
 	<head>
-		<title>About Me</title>
-		<link rel="icon" type="image/x-icon" href="/images/aa.png">
 		<meta charset="utf-8" />
-		<meta
-			name="viewport"
-			content="width=device-width, initial-scale=1, shrink-to-fit=no"
-		/>
-		<link
-			rel="stylesheet"
-			href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css"
-			integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
-			crossorigin="anonymous"
-		/>
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Portfolio | Andric Ang</title>
+		<meta name="description" content="Projects by Andric Ang: AI agents, NLP, computer vision, reinforcement learning, data pipelines and analytics." />
+		<meta property="og:title" content="Portfolio | Andric Ang" />
+		<meta property="og:description" content="Projects by Andric Ang: AI agents, NLP, computer vision, reinforcement learning, data pipelines and analytics." />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://cirdna.github.io/" />
+		<meta property="og:image" content="https://cirdna.github.io/images/me-web.jpg" />
+		<meta name="theme-color" content="#7b68ee" />
+		<link rel="icon" type="image/png" href="/images/aa.png" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-			rel="stylesheet"
-		/>
-		<link rel="stylesheet" href="\assets\css\main.css" />
-		<link rel="stylesheet" href="\assets\css\portfolio.css" />
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+		<link rel="stylesheet" href="/assets/css/site.css" />
 	</head>
-	<body style="display: block">
-		<header>
-			<nav class="navbar navbar-expand-sm navbar-light bg-light">
+	<body>
+		<a class="skip-link" href="#main">Skip to content</a>
+		<header class="site-header">
+			<div class="container nav">
+				<a class="brand" href="/"><img src="/images/aa.png" alt="" width="32" height="32" />Andric Ang</a>
+				<button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">
+					<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+				</button>
+				<nav aria-label="Main">
+					<ul class="nav-links" id="nav-links">
+						<li><a href="/">Home</a></li>
+						<li><a href="/about.html">About</a></li>
+						<li><a href="/portfolio.html" aria-current="page">Portfolio</a></li>
+						<li><a href="https://github.com/Cirdna" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+						<li><a href="https://drive.google.com/file/d/17JTBv4_ndVdoF2HYN8xxwSUMzpjb_Ae2/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+		<main id="main">
+			<section class="page-hero">
 				<div class="container">
-					<a class="navbar-brand" href="/index.html">Andric A.</a>
-					<button
-						class="navbar-toggler"
-						type="button"	
-						data-toggle="collapse"
-						data-target="#navbarNavDropdown"
-						aria-controls="navbarNavDropdown"
-						aria-expanded="false"
-						aria-label="Toggle navigation"
-					>
-						<span class="navbar-toggler-icon"></span>
-					</button>
-					<div
-						class="collapse navbar-collapse justify-content-end"
-						id="navbarNavDropdown"
-					>
-						<ul class="navbar-nav">
-							<li class="nav-item">
-								<a class="nav-link" href="/index.html">HOME</a>
-							</li>
-							<li class="nav-item">
-								<a class="nav-link" href="/about.html">ABOUT</a>
-							</li>
-							<li class="nav-item active">
-								<a class="nav-link" href="/portfolio.html">PORTFOLIO</a>
-							</li>
-							<li class="nav-item">
-								<a
-									class="nav-link"
-									href="https://github.com/Cirdna"
-									target="_blank"
-									>GITHUB</a
-								>
-							</li>
-							<li class="nav-item">
-								<a
-									class="nav-link"
-									href="https://drive.google.com/file/d/17JTBv4_ndVdoF2HYN8xxwSUMzpjb_Ae2/view?usp=sharing"
-									target="_blank"
-									>RESUME</a
-								>
-							</li>
-						</ul>
+					<p class="eyebrow">Portfolio</p>
+					<h1>Projects</h1>
+					<p>What I'm building now, and what I've shipped before. Work from my internships is on the <a href="/about.html#experience">About page</a>.</p>
+				</div>
+			</section>
+
+			<section class="section" style="padding-top:24px">
+				<div class="container">
+					<p class="eyebrow">Now</p>
+					<h2 class="section-title">In progress</h2>
+					<p class="section-lead">Ongoing work. These aren't finished yet.</p>
+					<div class="grid grid-2">
+						<article class="card card-plain">
+							
+							<div class="card-body">
+								<div class="card-meta"><span>Personal project</span><span class="badge-progress">In progress</span></div>
+								<h3>Carpark availability pipeline</h3>
+								<p>A data pipeline on the LTA DataMall API. EventBridge triggers Lambda to land Parquet in S3, Glue and Athena handle the catalogue and queries, and dbt builds Kimball models (an SCD2 dimension and a 5-minute fact table) with data tests. A Streamlit app forecasts availability for when you arrive.</p>
+								<ul class="chips"><li class="chip">AWS Lambda</li><li class="chip">S3</li><li class="chip">Glue</li><li class="chip">Athena</li><li class="chip">dbt</li><li class="chip">Streamlit</li></ul>
+								
+							</div>
+						</article>
+						<article class="card card-plain">
+							
+							<div class="card-body">
+								<div class="card-meta"><span>Hackathon</span><span class="badge-progress">In progress</span></div>
+								<h3>AITHENA</h3>
+								<p>A contract-ingestion tool for the SMU LIT Legal-Tech Hackathon 2026 that surfaces obligations, renewal dates and conflicts across contracts, with clause-level provenance. Built with Claude Code.</p>
+								<ul class="chips"><li class="chip">Legal tech</li><li class="chip">Claude Code</li></ul>
+								
+							</div>
+						</article>
+						<article class="card card-plain">
+							
+							<div class="card-body">
+								<div class="card-meta"><span>SMU-X module</span><span class="badge-progress">In progress</span></div>
+								<h3>SMU-X: Society for the Aged Sick</h3>
+								<p>Team consulting project on what drives families’ choice of nursing home, using surveys and staff interviews. The deliverable is an interactive dashboard with a scoring metric.</p>
+								<ul class="chips"><li class="chip">Consulting</li><li class="chip">User research</li><li class="chip">Dashboard</li></ul>
+								
+							</div>
+						</article>
+						<article class="card card-plain">
+							
+							<div class="card-body">
+								<div class="card-meta"><span>Side project</span><span class="badge-progress">Early stage</span></div>
+								<h3>NextOwner</h3>
+								<p>A web app for business-handover readiness and successor matching, where an AI agent interviews founders and maps their workflows. Currently at the wireframing stage.</p>
+								<ul class="chips"><li class="chip">AI agents</li><li class="chip">Product design</li></ul>
+								
+							</div>
+						</article>
 					</div>
 				</div>
-			</nav>
-		</header>
-		<div class="jumbotron mb-5">
-			<div class="container text-center">
-				<h1 style="font-weight: 600; font-size: 3.1em">PORTFOLIO</h1>
-			</div>
-		</div>
-		<div class="container">
-			<div class="row">
-				<div class="col" style="max-width: 20rem; min-width: 19rem">
-					<a href="https://www.ncs.co/en-sg/" target="_blank" rel="noopener noreferrer">
-					<img
-						class="card-img-top"
-						style="height: 16rem"
-						src="\images\ncs.jpg"
-					/>
-				</a>
+			</section>
+
+			<section class="section section-alt">
+				<div class="container">
+					<p class="eyebrow">Completed</p>
+					<h2 class="section-title">Past projects</h2>
+					<p class="section-lead">ML, data engineering and analytics projects.</p>
+					<div class="grid grid-3">
+						<a class="card" href="https://youtu.be/qYQTSmmsmM4" target="_blank" rel="noopener noreferrer">
+							<div class="card-media"><img src="/images/ssg_svc.jpg" alt="Smart Virtual Counsellor interface" loading="lazy" /></div>
+							<div class="card-body">
+								<div class="card-meta"><span>SkillsFuture Singapore</span></div>
+								<h3>Smart Virtual Counsellor</h3>
+								<p>AI job counsellor built during my SkillsFuture Singapore internship. OCR and NLP pipelines (NER, semantic similarity) extract skills from resumes, match users to roles, show their skill gaps and recommend courses. Deployed on GCP and on-premise servers.</p>
+								<ul class="chips"><li class="chip">NLP</li><li class="chip">OCR</li><li class="chip">TensorFlow</li><li class="chip">MongoDB</li><li class="chip">GCP</li></ul>
+								<div class="card-footer"><span class="card-link">Watch the trailer &rarr;</span></div>
+							</div>
+						</a>
+						<a class="card" href="https://github.com/Cirdna/Signal" target="_blank" rel="noopener noreferrer">
+							<div class="card-media"><img src="/images/Signal.png" alt="Signal app screenshot" loading="lazy" /></div>
+							<div class="card-body">
+								
+								<h3>Signal: sign-language interpreter</h3>
+								<p>Peer-to-peer video-call website that tracks hands and predicts signs live for both users with a custom CNN, so people who don’t know sign language can follow along.</p>
+								<ul class="chips"><li class="chip">CNN</li><li class="chip">Python</li><li class="chip">Flask</li><li class="chip">TensorFlow/Keras</li></ul>
+								<div class="card-footer"><span class="card-link">View on GitHub &rarr;</span></div>
+							</div>
+						</a>
+						<a class="card" href="https://github.com/Cirdna/DCADA-GAN" target="_blank" rel="noopener noreferrer">
+							<div class="card-media"><img src="/images/GAN.jpg" alt="Grid of GAN-generated images" loading="lazy" /></div>
+							<div class="card-body">
+								
+								<h3>DCADA-GAN</h3>
+								<p>DCGAN-style architectures with adaptive discriminator augmentation on CIFAR-10. Experimented with augmentation policies, loss dynamics and hyperparameters to reduce mode collapse and stabilise training on small datasets.</p>
+								<ul class="chips"><li class="chip">GANs</li><li class="chip">TensorFlow/Keras</li></ul>
+								<div class="card-footer"><span class="card-link">View on GitHub &rarr;</span></div>
+							</div>
+						</a>
+						<a class="card" href="https://github.com/Cirdna/LunarLanderV2" target="_blank" rel="noopener noreferrer">
+							<div class="card-media"><img src="/images/LunarLander.jpg" alt="Lunar lander environment" loading="lazy" /></div>
+							<div class="card-body">
+								
+								<h3>Lunar Lander with reinforcement learning</h3>
+								<p>Solved the LunarLander-v2 environment with a Double DQN and compared it against a standard DQN.</p>
+								<ul class="chips"><li class="chip">Reinforcement learning</li><li class="chip">DQN / DDQN</li><li class="chip">TensorFlow/Keras</li></ul>
+								<div class="card-footer"><span class="card-link">View on GitHub &rarr;</span></div>
+							</div>
+						</a>
+						<article class="card">
+							<div class="card-media"><img src="/images/JustTaxi.jpg" alt="Taxi telemetry visualisation" loading="lazy" /></div>
+							<div class="card-body">
+								<div class="card-meta"><span>Oct 2021 &ndash; Mar 2022</span></div>
+								<h3>JustTAXI: safe-ride prediction</h3>
+								<p>End-to-end ML pipeline classifying safe and high-risk drivers from over 7 million rows of taxi telemetry, with feature generation and aggregation, outlier treatment, SMOTE and undersampling, plus Tableau visualisations of the findings.</p>
+								<ul class="chips"><li class="chip">Python</li><li class="chip">pandas</li><li class="chip">Tableau</li></ul>
+								
+							</div>
+						</article>
+						<article class="card">
+							<div class="card-media"><img src="/images/Arima.jpg" alt="Air pollution forecast chart" loading="lazy" /></div>
+							<div class="card-body">
+								
+								<h3>Air-pollution time series</h3>
+								<p>ARIMA models forecasting the next 60 days for each gas, using the ADF stationarity test, seasonal decomposition and grid search.</p>
+								<ul class="chips"><li class="chip">Python</li><li class="chip">ARIMA</li></ul>
+								
+							</div>
+						</article>
+						<article class="card">
+							<div class="card-media"><img src="/images/MusicStore.jpg" alt="Music store database diagram" loading="lazy" /></div>
+							<div class="card-body">
+								
+								<h3>Music store data warehouse</h3>
+								<p>Cleaned raw data with pandas and NumPy, designed an ERD, built the SQL database and load pipeline, then queried it for insights.</p>
+								<ul class="chips"><li class="chip">Python</li><li class="chip">SQL</li><li class="chip">ERD</li></ul>
+								
+							</div>
+						</article>
+						<article class="card">
+							<div class="card-media"><img src="/images/Clustering.jpg" alt="Customer cluster plot" loading="lazy" /></div>
+							<div class="card-body">
+								
+								<h3>Mall customer segmentation</h3>
+								<p>Compared and tuned clustering algorithms, identified six customer segments and ranked them by value to the mall.</p>
+								<ul class="chips"><li class="chip">Python</li><li class="chip">Clustering</li></ul>
+								
+							</div>
+						</article>
+						<article class="card">
+							<div class="card-media"><img src="/images/CNN.jpg" alt="CIFAR-10 sample images" loading="lazy" /></div>
+							<div class="card-body">
+								
+								<h3>CIFAR-10 image classifier</h3>
+								<p>Built and trained a convolutional neural network to classify CIFAR-10 images.</p>
+								<ul class="chips"><li class="chip">CNN</li><li class="chip">TensorFlow/Keras</li></ul>
+								
+							</div>
+						</article>
+						<article class="card">
+							<div class="card-media"><img src="/images/DAVI.jpg" alt="Air passenger data visualisation" loading="lazy" /></div>
+							<div class="card-body">
+								
+								<h3>Air passengers and cargo analysis</h3>
+								<p>Merged passenger and cargo datasets, preprocessed and visualised them, and made recommendations from the analysis.</p>
+								<ul class="chips"><li class="chip">Python</li><li class="chip">Tableau</li></ul>
+								
+							</div>
+						</article>
+					</div>
 				</div>
-				
-				<div class="col">
-					<a href="https://www.ncs.co/en-sg/" target="_blank" rel="noopener noreferrer"
-						><h4>
-							Internship at NCS (SAS)
-						</h4></a
-					>
-					<p>
-						During my 3rd year of Polytechnic, I took part in an internship at NCS as an Data Analyst Intern. There gained valuable work experience and exposure, such as working and communicating with co workers. I also got to work in a real world production and development environment which gave me more insight into the DevOps process. I was able to learn and apply various data processing, engineering and staging methods while conducting all of it in SAS which is a new language and software suite I picked up.
-					</p>
+			</section>
+			<section class="section">
+				<div class="container">
+					<div class="cta">
+						<div>
+							<h2>Let's build something useful</h2>
+							<p>Open to internships in AI engineering, forward deployed engineering and data. The quickest way to reach me is email or LinkedIn.</p>
+						</div>
+						<div class="hero-actions">
+							<a class="btn btn-light" href="mailto:andric.ang@gmail.com">Email me</a>
+							<a class="btn btn-outline-light" href="https://www.linkedin.com/in/andric-ang/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+						</div>
+					</div>
 				</div>
-			</div>
-			<hr class="my-5" />
-			<div class="row">
-				<div class="col" style="max-width: 20rem; min-width: 19rem">
-					<a href="https://youtu.be/qYQTSmmsmM4" target="_blank" rel="noopener noreferrer">
-					<img
-						class="card-img-top"
-						style="height: 16rem"
-						src="\images\ssg_svc.jpg"
-					/>
-				</a>
+			</section>
+		</main>
+		<footer class="site-footer">
+			<div class="container footer-inner">
+				<span>&copy; <span id="year">2026</span> Andric Ang</span>
+				<div class="footer-links">
+					<a href="mailto:andric.ang@gmail.com">andric.ang@gmail.com</a>
+					<a href="https://www.linkedin.com/in/andric-ang/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+					<a href="https://github.com/Cirdna" target="_blank" rel="noopener noreferrer">GitHub</a>
+					<a href="https://drive.google.com/file/d/17JTBv4_ndVdoF2HYN8xxwSUMzpjb_Ae2/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a>
 				</div>
-				<div class="col">
-					<a href="https://youtu.be/qYQTSmmsmM4" target="_blank" rel="noopener noreferrer"
-						><h4>
-							"Smart Virtual Counsellor" done for SkillsFuture (Full Stack, Tensorflow, MongoDB)
-						</h4></a
-					>
-					<p>
-						For my Final Year Project, I worked with Skills Future to create a Smart Virtual Counsellor, a website where users can input their resumes and be recommended jobs that are relevant to them. It also shows them what skills they might be lacking for different jobs and recommends them courses to learn those skills. We did this by using OCR to read resumes, then sending it to an AI job recommender engine that uses the info in the users resume to recommend them jobs.
-						<br><a href="https://youtu.be/qYQTSmmsmM4" target="_blank" rel="noopener noreferrer"><h6>(Click for more)</h6></a>
-					</p>
-				</div>
-			</div>
-			<hr class="my-5" />
-			<div class="row">
-				<div class="col" style="max-width: 20rem; min-width: 16rem">
-					<a href="https://github.com/Cirdna/DCADA-GAN" target="_blank" rel="noopener noreferrer"
-						>
-					<img
-						class="card-img-top"
-						style="height: 16rem"
-						src="\images\GAN.jpg"
-					/>
-					</a>
-				</div>
-				<div class="col">
-					<a href="https://github.com/Cirdna/DCADA-GAN" target="_blank" rel="noopener noreferrer"
-						><h4>
-							DEEP CONVOLUTIONAL ADAPTIVE DISCRIMINATOR AUGMENTATION GANs WITH
-							CIFAR10 (Tensorflow/Keras)
-						</h4></a
-					>
-					<p>
-						My first experience building and training a Generative Adversarial
-						Network using the CIFAR10 dataset. Where I explored an adaptive
-						discriminator augmentation method used in state of the art GAN
-						models. The aim of this project was to generate 1000 new images
-						using the CIFAR10 dataset.
-						<br><a href="https://github.com/Cirdna/DCADA-GAN" target="_blank" rel="noopener noreferrer"><h6>(Click for more)</h6></a>
-					</p>
-				</div>
-			</div>
-			<hr class="my-5" />
-			<div class="row">
-				<div class="col" style="max-width: 20rem; min-width: 16rem">
-					<a href="https://github.com/Cirdna/LunarLanderV2" target="_blank" rel="noopener noreferrer"
-						>
-					<img
-						class="card-img-top"
-						style="height: 16rem"
-						src="\images\LunarLander.jpg"
-					/>
-					</a>
-				</div>
-				<div class="col">
-					<a href="https://github.com/Cirdna/LunarLanderV2" target="_blank" rel="noopener noreferrer"
-						><h4>
-							LANDING A LUNAR LANDER USING REINFORCEMENT LEARNING
-							(Tensorflow/Keras)
-						</h4></a
-					>
-					<p>
-						My first try at building and training a Reinforcement Learning
-						algorithm. The objective was to solve the LunarLander v2 environment
-						in the OpenAI gym. I approached it by using a Double Deep Q Learning
-						Network while also trying the Deep Q Learning Network.
-						<br><a href="https://github.com/Cirdna/LunarLanderV2" target="_blank" rel="noopener noreferrer"><h6>(Click for more)</h6></a>
-					</p>
-				</div>
-			</div>
-			<hr class="my-5" />
-			<div class="row">
-				<div class="col" style="max-width: 20rem; min-width: 16rem">
-					<img
-						class="card-img-top"
-						style="height: 16rem"
-						src="\images\JustTaxi.jpg"
-					/>
-				</div>
-				<div class="col">
-					<a href="#"
-						><h4>
-							ADVANCED DATA PREPROCESSING, ANALYTICS AND VISUALISATION ON LARGE
-							DATASET AND SETTING UP MACHINE LEARNING PIPELINE (Python,
-							scikit-Learn, Tableau)
-						</h4></a
-					>
-					<p>
-						The aim of this project was to find out if a taxi driver was
-						considered a safe or dangerous driver based off driving telemetry.
-						We worked with a dataset with 7million+ rows and used advanced data
-						preprocessing methods such as feature generation, feature
-						aggregation, outlier treatment and data balancing using SMOTE and
-						undersampling. We then developed a machine learning pipeline to
-						train a model to predict if a Taxi driver is a safe or dangerous
-						driver based off their telemetry. We also used Tableau to visualise
-						some of our findings about the relationships between various
-						telemetry readings and a safe or dangerous classification.
-					</p>
-				</div>
-			</div>
-			<hr class="my-5" />
-			<div class="row">
-				<div class="col" style="max-width: 20rem; min-width: 16rem">
-					<a href="https://github.com/Cirdna/Signal" target="_blank" rel="noopener noreferrer"
-						>
-					<img
-						class="card-img-top"
-						style="height: 16rem"
-						src="\images\Signal.png"
-					/>
-					</a>
-				</div>
-				<div class="col">
-					<a href="https://github.com/Cirdna/Signal" target="_blank" rel="noopener noreferrer"
-						><h4>
-							SIGNAL, YOUR SIGN LANGUAGE INTERPRETOR (Python, HTML, Flask,
-							Tensorflow/Keras)
-						</h4></a
-					>
-					<p>
-						Signal is a website that allows its users to video call each other
-						using a peer to peer connection. During the video call, users are
-						able to use sign language to communicate and the website will be
-						able to track the users hands and try to predict what sign language
-						the user is showing. It will then show the prediction on the screen
-						of both users allowing people who do not know sign language to be
-						able to understand the signs.
-						<br><a href="https://github.com/Cirdna/Signal" target="_blank" rel="noopener noreferrer"><h6>(Click for more)</h6></a>
-					</p>
-				</div>
-			</div>
-			<hr class="my-5" />
-			<div class="row">
-				<div class="col" style="max-width: 20rem; min-width: 16rem">
-					<img
-						class="card-img-top"
-						style="height: 16rem"
-						src="\images\CNN.jpg"
-					/>
-				</div>
-				<div class="col">
-					<a href="#"
-						><h4>
-							IMAGE CLASSIFICATION USING CONVOLUTIONAL NEURAL NETWORK ON THE
-							CIFAR10 DATASET (Python, Tensorflow/Keras)
-						</h4></a
-					>
-					<p>
-						This is my first attempt at building and training a convolutional
-						neural network. The aim of this project was to build a CNN that is
-						able to classify the images in the CIFAR10 dataset. After lots of
-						research while doing this project, I have gained a deeper
-						understanding of how the CNN architecture works and the different
-						layers within it.
-					</p>
-				</div>
-			</div>
-			<hr class="my-5" />
-			<div class="row">
-				<div class="col" style="max-width: 20rem; min-width: 16rem">
-					<img
-						class="card-img-top"
-						style="height: 16rem"
-						src="\images\MusicStore.jpg"
-					/>
-				</div>
-				<div class="col">
-					<a href="#"
-						><h4>
-							DATA WAREHOUSE AND PREPROCESSING FOR A MUSIC STORE (Python, SQL)
-						</h4></a
-					>
-					<p>
-						The aim of this project was to do preprocessing on the Excel dataset
-						in Python using tools such as Pandas and Numpy. After doing
-						preprocessing such as cleaning dirty data, removing invalid rows and
-						standardising the format of the cells. I then created a ERD diagram
-						for the SQL database. I then create a SQL database based to the ERD
-						diagram and coded a pipeline to load the preprocessed data from
-						Python to SQL. Afterwards I was able to query the data using SQL and
-						come up with some meaningful insights.
-					</p>
-				</div>
-			</div>
-			<hr class="my-5" />
-			<div class="row">
-				<div class="col" style="max-width: 20rem; min-width: 19rem">
-					<img
-						class="card-img-top"
-						style="height: 16rem"
-						src="\images\Arima.jpg"
-					/>
-				</div>
-				<div class="col">
-					<a href="#"
-						><h4>
-							TIME SERIES USING ARIMA ON AIR POLLUTION DATASET (Python)
-						</h4></a
-					>
-					<p>
-						The aim of this project was to create a time series model that was
-						able to predict the next 60 days of values for each gas in the air
-						pollution dataset. I used various forms of data engineering such as
-						outlier removal, AdFuller stationary test. Seasonal Decomposition to
-						check for trends and seasonality. Conducted gridsearch on my final
-						model to find the optimal parameters that is used for the best
-						performing model. Then I use the final model to predict the values
-						for each gas for the next 60 days.
-					</p>
-				</div>
-			</div>
-			<hr class="my-5" />
-			<div class="row">
-				<div class="col" style="max-width: 20rem; min-width: 16rem">
-					<img
-						class="card-img-top"
-						style="height: 16rem"
-						src="\images\Clustering.jpg"
-					/>
-				</div>
-				<div class="col">
-					<a href="#"
-						><h4>DATA CLUSTERING ON MALL CUSTOMERS DATASET (Python)</h4></a
-					>
-					<p>
-						For this project, I did data clustering on the Mall Customers
-						dataset. I trained multiple clustering algorithms and found the
-						optimal parameters for everyone of them. I then picked the model
-						that produced the best and cleanest result. After choosing my final
-						model, I conducted some visual analysis on how the data was
-						clustered and came up with 6 different types of demographics that I
-						found within the Mall Customers dataset. Finally, I analysed and
-						explained the key features of each demographic and ranked them based
-						on if they were valuable customers in the mall.
-					</p>
-				</div>
-			</div>
-			<hr class="my-5" />
-			<div class="row">
-				<div class="col" style="max-width: 20rem; min-width: 16rem">
-					<img
-						class="card-img-top"
-						style="height: 16rem"
-						src="\images\DAVI.jpg"
-					/>
-				</div>
-				<div class="col">
-					<a href="#"
-						><h4>
-							DATA PREPROCESSING, ANALYSIS AND VISUALISATION ON AIR PASSENGERS
-							AND CARGO DATASET (Python, Tableau)
-						</h4></a
-					>
-					<p>
-						This was my first project where I did data engineering,
-						preprocessing, analysis and visualisation. First, I did data
-						engineering by merging multiple datasets such as passenger arrivals
-						and passenger departures. I then did the usual data preprocessing by
-						removing null values, outliers and normality tests. Next, I
-						visualised the data and performed analysis on it and came out with
-						recommendations for my objectives.
-					</p>
-				</div>
-			</div>
-			<hr class="my-5" />
-		</div>
-		<footer>
-			<div class="container">
-				<h1>Contact Me</h1>
-				<p>Email: Andric.Ang@gmail.com</p>
 			</div>
 		</footer>
-		<script
-			src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
-			integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
-			crossorigin="anonymous"
-		></script>
-		<script
-			src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js"
-			integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
-			crossorigin="anonymous"
-		></script>
-		<script
-			src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js"
-			integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
-			crossorigin="anonymous"
-		></script>
+		<script src="/assets/js/site.js"></script>
 	</body>
 </html>
