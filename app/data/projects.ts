@@ -56,17 +56,17 @@ export const completed: Project[] = [
 	{
 		title: 'CodeAlong: live-coding classroom',
 		description:
-			'Team of six (SMU Web Application Development II). Professors code live while students follow in a browser IDE running real Node, with a live “who’s stuck” dashboard, an AI-assisted help queue for TAs, replays and end-of-class reports. I owned the database (Supabase/Postgres schema, RLS policies, views and triggers), auth and roles, and the data behind the reports.',
+			'A live-coding classroom where professors code while students follow along in a browser IDE that runs real Node. Staff get a live dashboard of who’s stuck, TAs work through a help queue with AI-assisted diagnosis, and students get a replay of the session while professors get an end-of-class report.',
 		tags: ['Vue 3', 'Supabase', 'Postgres', 'Vitest', 'Playwright', 'Vercel'],
-		meta: 'SMU · Nov 2026',
+		meta: 'SMU Web Application Development II · Nov 2026',
 		link: 'https://github.com/Cirdna/codeAlong',
 	},
 	{
 		title: 'WADTIFY: playlist manager',
 		description:
-			'Team of six (SMU IS113). A music web app where users sign up, upload songs, build playlists, favourite and review tracks, with authentication on every protected action. I built playlist management.',
+			'A music web app where users sign up, upload songs, build playlists, and favourite and review tracks, with authentication on every protected action.',
 		tags: ['Express.js', 'MongoDB', 'EJS', 'MVC'],
-		meta: 'SMU',
+		meta: 'SMU IS113',
 	},
 	{
 		title: 'Smart Virtual Counsellor',
