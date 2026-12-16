@@ -1,0 +1,9 @@
+<template>
+	<a class="skip-link" href="#main">Skip to content</a>
+	<SiteHeader />
+	<main id="main">
+		<NuxtPage />
+		<ContactCta />
+	</main>
+	<SiteFooter />
+</template>
