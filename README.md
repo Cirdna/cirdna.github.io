@@ -1,37 +1,25 @@
-## Welcome to GitHub Pages
+# cirdna.github.io
 
-You can use the [editor on GitHub](https://github.com/Cirdna/cirdna.github.io/edit/main/README.md) to maintain and preview the content for your website in Markdown files.
+Andric Ang's portfolio site, built with [Nuxt](https://nuxt.com) (Vue 3) and generated as static pages for GitHub Pages.
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+## Editing content
 
-### Markdown
+Most content lives in plain data files, so you rarely need to touch the page templates:
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+- `app/data/experience.ts`: roles, education, certifications, skills and activities
+- `app/data/projects.ts`: in-progress and completed projects (set `featured: true` to show one on the home page)
+- `app/data/site.ts`: email, GitHub, LinkedIn and resume links
 
-```markdown
-Syntax highlighted code block
+Pages are in `app/pages/`, shared pieces in `app/components/`, and styles in `app/assets/css/site.css`. Images go in `public/images/`.
 
-# Header 1
-## Header 2
-### Header 3
+## Running locally
 
-- Bulleted
-- List
-
-1. Numbered
-2. List
-
-**Bold** and _Italic_ and `Code` text
-
-[Link](url) and ![Image](src)
+```bash
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # static site in .output/public
 ```
 
-For more details see [Basic writing and formatting syntax](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
+## Deploying
 
-### Jekyll Themes
-
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/Cirdna/cirdna.github.io/settings/pages). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
-
-### Support or Contact
-
-Having trouble with Pages? Check out our [documentation](https://docs.github.com/categories/github-pages-basics/) or [contact support](https://support.github.com/contact) and we’ll help you sort it out.
+Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages. In the repo's Settings > Pages, the source must be set to **GitHub Actions**.
