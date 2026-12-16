@@ -40,8 +40,8 @@ useSeoMeta({
 				</p>
 				<p>
 					I'm on track for Summa Cum Laude at SMU, made the Dean's List (AY2025/26) and am an SMU Merit Scholar. I also mentor at Coders
-					Assembly, was a Teaching Assistant for Data Structures and Algorithms and for Economics &amp; Society, and was a finalist at
-					<strong>BrainHack TIL-AI 2026</strong>.
+					Assembly, will be a Teaching Assistant for Data Structures and Algorithms from January 2027, was a Teaching Assistant for
+					Economics &amp; Society, and was a finalist at <strong>BrainHack TIL-AI 2026</strong>.
 				</p>
 				<p>
 					Outside of work I'm a competitive gamer who reviews his own stats to improve (I founded and ran an eSports team for four years), and
