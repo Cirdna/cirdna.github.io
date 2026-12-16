@@ -2,6 +2,7 @@
 import { links } from '~/data/site'
 import { roles, internshipNames } from '~/data/experience'
 import { completed } from '~/data/projects'
+import { testimonial } from '~/data/testimonials'
 
 // Keep the old .html URLs working
 definePageMeta({ alias: ['/index.html'] })
@@ -76,6 +77,25 @@ const featured = completed.filter((p) => p.featured)
 					</p>
 				</div>
 			</div>
+		</div>
+	</section>
+
+	<section class="section">
+		<div class="container">
+			<p class="eyebrow reveal">Testimonial</p>
+			<figure class="testimonial reveal">
+				<blockquote>
+					<p class="testimonial-quote">&ldquo;{{ testimonial.quote }}&rdquo;</p>
+					<ul class="testimonial-highlights">
+						<li v-for="h in testimonial.highlights" :key="h">&ldquo;{{ h }}&rdquo;</li>
+					</ul>
+				</blockquote>
+				<figcaption>
+					<strong>{{ testimonial.name }}</strong>
+					<span>{{ testimonial.title }}</span>
+					<span class="testimonial-context">{{ testimonial.context }}</span>
+				</figcaption>
+			</figure>
 		</div>
 	</section>
 
