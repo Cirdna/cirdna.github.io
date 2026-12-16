@@ -91,6 +91,7 @@ const featured = completed.filter((p) => p.featured)
 						<h3>{{ internshipNames[r.org] ?? r.org }}</h3>
 						<div class="role">{{ r.title.replace(' (Industry Project)', '') }}</div>
 						<p>{{ r.summary }}</p>
+						<a v-if="r.reference" class="inline-link ref-link" :href="r.reference.href" target="_blank" rel="noopener">{{ r.reference.label }} <span class="arrow">&nearr;</span></a>
 					</div>
 				</li>
 			</ul>

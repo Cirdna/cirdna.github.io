@@ -1269,3 +1269,10 @@ a.card:hover .card-link .arrow {
 		transform: none;
 	}
 }
+
+/* Reference letter link on experience entries */
+.ref-link {
+	display: inline-block;
+	margin-top: 10px;
+	font-size: 0.9rem;
+}
