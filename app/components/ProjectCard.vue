@@ -11,9 +11,10 @@ const attrs = p.link ? { href: p.link, target: '_blank', rel: 'noopener noreferr
 	<component :is="tag" v-bind="attrs" class="card reveal" :class="{ 'card-plain': !p.image }" :style="delay ? { '--d': `${delay}s` } : undefined">
 		<div v-if="p.image" class="card-media"><img :src="`/images/${p.image}`" :alt="p.alt" loading="lazy" /></div>
 		<div class="card-body">
-			<div v-if="p.meta || p.status" class="card-meta">
+			<div v-if="p.meta || p.status || p.award" class="card-meta">
 				<span>{{ p.meta }}</span>
 				<span v-if="p.status" class="badge-progress">{{ p.status }}</span>
+				<span v-else-if="p.award" class="badge-award">{{ p.award }}</span>
 			</div>
 			<h3>{{ p.title }}</h3>
 			<p>{{ p.description }}</p>

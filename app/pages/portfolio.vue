@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { inProgress, completed } from '~/data/projects'
+import { inProgress, hackathons, completed } from '~/data/projects'
 
 // Keep the old .html URLs working
 definePageMeta({ alias: ['/portfolio.html'] })
@@ -37,9 +37,20 @@ useSeoMeta({
 
 	<section class="section section-paper">
 		<div class="container">
+			<p class="eyebrow reveal">Hackathons</p>
+			<h2 class="section-title reveal">Built under pressure</h2>
+			<p class="section-lead reveal">Team builds from hackathons and AI competitions.</p>
+			<div class="grid grid-3">
+				<ProjectCard v-for="(p, i) in hackathons" :key="p.title" :project="p" :delay="i * 0.08" />
+			</div>
+		</div>
+	</section>
+
+	<section class="section">
+		<div class="container">
 			<p class="eyebrow reveal">Completed</p>
 			<h2 class="section-title reveal">Past projects</h2>
-			<p class="section-lead reveal">ML, data engineering and analytics projects.</p>
+			<p class="section-lead reveal">Web apps, ML, data engineering and analytics projects.</p>
 			<div class="grid grid-3">
 				<ProjectCard v-for="(p, i) in completed" :key="p.title" :project="p" :delay="(i % 3) * 0.08" />
 			</div>
