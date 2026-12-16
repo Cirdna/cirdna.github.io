@@ -1,4 +1,4 @@
-// Nav toggle, footer year, scroll reveal and tile spotlight
+// Nav toggle, footer year, scroll reveal and header border
 (function () {
 	document.documentElement.classList.add("js");
 
@@ -32,11 +32,12 @@
 		items.forEach(function (el) { el.classList.add("in"); });
 	}
 
-	document.querySelectorAll(".tile").forEach(function (tile) {
-		tile.addEventListener("pointermove", function (ev) {
-			var r = tile.getBoundingClientRect();
-			tile.style.setProperty("--mx", ev.clientX - r.left + "px");
-			tile.style.setProperty("--my", ev.clientY - r.top + "px");
-		});
-	});
+	var header = document.querySelector(".site-header");
+	if (header) {
+		var onScroll = function () {
+			header.classList.toggle("scrolled", window.scrollY > 8);
+		};
+		window.addEventListener("scroll", onScroll, { passive: true });
+		onScroll();
+	}
 })();
